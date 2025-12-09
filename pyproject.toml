@@ -1,0 +1,14 @@
+[project]
+name = "kassparo-assignment"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "langchain>=0.3.27",
+    "langchain-groq>=0.1.0",
+    "langgraph>=0.6.11",
+    "openai>=2.9.0",
+    "pydantic>=2.12.5",
+    "python-dotenv>=1.2.1",
+]
